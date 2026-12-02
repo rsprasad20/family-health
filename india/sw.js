@@ -1,6 +1,6 @@
 // India Health offline cache. Bump VERSION when the page changes.
-const VERSION = 'ih-2026-12-02d';
-const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png?v=2', 'icon-192.png?v=2', 'icon-512.png?v=2'];
+const VERSION = 'ih-2026-12-02e';
+const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png?v=3', 'icon-192.png?v=3', 'icon-512.png?v=3'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
